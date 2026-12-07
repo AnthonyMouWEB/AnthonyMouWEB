@@ -64,7 +64,7 @@ const anthony = {
 
 ### My Tech Stack
 
-<img src="https://skillicons.dev/icons?i=js,html,css,react,linkedin,vscode,figma,git,github,vercel,sass,npm,postman,windows,bootstrap,tailwind,mongodb,vite,nodejs&perline=15" />
+<img src="https://skillicons.dev/icons?i=js,html,css,react,linkedin,vscode,figma,git,github,vercel,sass,npm,postman,windows,bootstrap,tailwind,mongodb,vite,nodejs,express&perline=15" />
 
 </div>
 
