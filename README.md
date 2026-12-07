@@ -15,9 +15,9 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00D9FF?style=for-the-badge&logo=vercel&logoColor=white)](https://anthony-moutafian.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/anthony-moutafian/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-white?style=for-the-badge&logo=github&logoColor=black)](https://github.com/AnthonyMoutafian)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00D9FF?style=for-the-badge&logo=vercel&logoColor=white)](https://anthonymoutafian.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/anthonymoutafian/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-white?style=for-the-badge&logo=github&logoColor=black)](https://github.com/AnthonyMouWEB)
 
 </div>
 
